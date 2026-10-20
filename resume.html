@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Divakar Singh — Resume: Backend & Distributed Systems Engineer, C++, real-time systems, BEL, M.Tech IIT Jammu">
+    <title>Resume — Divakar Singh | Systems Engineer</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&family=Fira+Code:wght@400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Matrix Code Rain Canvas -->
+    <canvas id="matrix-bg" aria-hidden="true"></canvas>
+
+    <!-- Navigation -->
+    <nav class="nav" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo" aria-label="Home">
+                <span class="logo-bracket">&lt;</span>DS<span class="logo-bracket"> /&gt;</span>
+            </a>
+
+            <!-- Hamburger Menu Button -->
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">
+                        <span class="nav-comment">// </span>Home</a></li>
+                <li><a href="index.html#about" class="nav-link">
+                        <span class="nav-comment">// </span>About</a></li>
+                <li><a href="skills.html" class="nav-link">
+                        <span class="nav-comment">// </span>Tech Stack</a></li>
+                <li><a href="projects.html" class="nav-link">
+                        <span class="nav-comment">// </span>Projects</a></li>
+                <li><a href="experience.html" class="nav-link">
+                        <span class="nav-comment">// </span>Experience</a></li>
+                <li><a href="resume.html" class="nav-link active">
+                        <span class="nav-comment">// </span>Resume</a></li>
+                <li><a href="contact.html" class="nav-link">
+                        <span class="nav-comment">// </span>Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Resume Section -->
+    <section id="resume" class="section" style="padding-top: 120px;">
+        <div class="container">
+            <div class="section-header no-print">
+                <p class="section-comment">// cat resume.pdf</p>
+                <h2 class="section-title gradient-text">Resume</h2>
+                <p class="section-subtitle">The one-page version: systems, research, and results</p>
+            </div>
+
+            <div class="resume-actions no-print">
+                <button type="button" class="btn btn-primary" id="resumePrint">
+                    <span class="btn-icon">↓</span> Download PDF
+                </button>
+                <a href="contact.html" class="btn btn-secondary">
+                    <span class="btn-icon">$</span> Init Connection
+                </a>
+            </div>
+
+            <article class="resume-doc glass-card">
+                <header class="resume-head">
+                    <h1 class="gradient-text">Divakar Singh</h1>
+                    <p class="resume-role">Backend &amp; Distributed Systems Engineer | C++ | Real-Time Systems</p>
+                    <p class="resume-contact">
+                        Ghaziabad, India (IST) | Open to Remote | +91 97604 17248 |
+                        <a href="mailto:hidivakarsingh@gmail.com">hidivakarsingh@gmail.com</a><br>
+                        <a href="https://www.linkedin.com/in/divakar-singh-232a9b22b" target="_blank"
+                            rel="noopener">linkedin.com/in/divakar-singh-232a9b22b</a> |
+                        <a href="https://www.youtube.com/@bytewiseacademycomputer" target="_blank"
+                            rel="noopener">youtube.com/@bytewiseacademycomputer</a>
+                    </p>
+                </header>
+
+                <section class="resume-section">
+                    <h2>Summary</h2>
+                    <p>Backend and systems engineer, 5+ years on low-latency, safety-critical software for defence and
+                        metro rail. Modern C++, lock-free concurrency, and OPC UA/REST/TCP integration across Linux and
+                        QNX RTOS, owned from architecture to production. M.Tech, IIT Jammu; IEEE and Springer
+                        publications.</p>
+                </section>
+
+                <section class="resume-section resume-skills">
+                    <h2>Technical Skills</h2>
+                    <p><strong>Languages:</strong> C++, C, C#, Qt C++, Python, SQL</p>
+                    <p><strong>Concurrency &amp; Real-Time:</strong> Multithreading, lock-free data structures, thread
+                        synchronization, deterministic execution, latency optimization, IPC (shared memory, message
+                        queues), RAII</p>
+                    <p><strong>Protocols &amp; Integration:</strong> OPC UA (OPC Foundation stack), OPC DA (COM/DCOM),
+                        TCP/IP, UDP, socket programming, REST APIs, serial communication</p>
+                    <p><strong>Distributed Systems:</strong> Microservices, high availability, fault tolerance, graceful
+                        degradation, telemetry pipelines, health monitoring</p>
+                    <p><strong>Platforms:</strong> Linux (RHEL/Ubuntu), QNX RTOS, Windows</p>
+                    <p><strong>Embedded &amp; Hardware:</strong> Raspberry Pi, Arduino, ESP32</p>
+                    <p><strong>Frameworks &amp; Tooling:</strong> STL, Boost, Qt, .NET, ASP.NET Core, CMake, GCC/Clang,
+                        Git, CI/CD, GDB, Wireshark, core dump analysis</p>
+                    <p><strong>Domain &amp; Standards:</strong> iCBTC, iATO, TCMS, ASTERIX CAT-48, MISRA C++, LDRA</p>
+                </section>
+
+                <section class="resume-section">
+                    <h2>Experience</h2>
+
+                    <div class="resume-entry">
+                        <div class="resume-entry-row">
+                            <h3>Senior Software Engineer (Member Research Staff)</h3>
+                            <span class="resume-date">Jul 2021 – Present</span>
+                        </div>
+                        <div class="resume-entry-row">
+                            <span class="resume-org">Bharat Electronics Limited (BEL)</span>
+                            <span class="resume-org">Ghaziabad, India</span>
+                        </div>
+                        <ul>
+                            <li>Architected real-time C++/C# backend services across distributed subsystems on Linux and
+                                QNX RTOS, sustaining sub-millisecond latency in safety-critical defence and metro rail
+                                deployments.</li>
+                            <li>Raised throughput 40% via multithreading optimization, lock-free data structures and
+                                disciplined memory management across REST, OPC UA, TCP and UDP pipelines.</li>
+                            <li>Designed fault-tolerant architectures — graceful degradation, watchdog auto-recovery,
+                                health monitoring — cutting fault-isolation time from hours to minutes.</li>
+                            <li>Owned vehicle-level system design for a metro rail control computer, and built a
+                                production OPC UA client carrying mission-critical control commands to trainborne
+                                subsystems.</li>
+                        </ul>
+                    </div>
+
+                    <div class="resume-entry">
+                        <div class="resume-entry-row">
+                            <h3>Backend Developer Intern</h3>
+                            <span class="resume-date">Apr 2021 – Jun 2021</span>
+                        </div>
+                        <div class="resume-entry-row">
+                            <span class="resume-org">Autolytics Pvt. Ltd.</span>
+                            <span class="resume-org">Remote</span>
+                        </div>
+                        <ul>
+                            <li>Built a production backend service and secure web portal for automated server command
+                                execution, monitoring and alerting.</li>
+                            <li>Designed RESTful APIs with authentication, access control and auditable execution
+                                workflows.</li>
+                        </ul>
+                    </div>
+
+                    <div class="resume-entry">
+                        <div class="resume-entry-row">
+                            <h3>Data Recovery Engineer</h3>
+                            <span class="resume-date">Apr 2018 – May 2019</span>
+                        </div>
+                        <div class="resume-entry-row">
+                            <span class="resume-org">Sunrise Computer Centers</span>
+                            <span class="resume-org">Gorakhpur, India</span>
+                        </div>
+                        <ul>
+                            <li>Recovered enterprise data from damaged storage media via low-level file system diagnosis
+                                and binary-level debugging.</li>
+                            <li>Diagnosed performance bottlenecks, advised on RAM and SSD upgrades, and handled OS and
+                                application setup for client systems.</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <section class="resume-section">
+                    <h2>Education</h2>
+
+                    <div class="resume-entry">
+                        <div class="resume-entry-row">
+                            <h3>M.Tech, Computer Science &amp; Engineering</h3>
+                            <span class="resume-date">2019 – 2021</span>
+                        </div>
+                        <div class="resume-entry-row">
+                            <span class="resume-org">Indian Institute of Technology (IIT) Jammu</span>
+                        </div>
+                    </div>
+
+                    <div class="resume-entry">
+                        <div class="resume-entry-row">
+                            <h3>B.Tech, Information Technology</h3>
+                            <span class="resume-date">2013 – 2017</span>
+                        </div>
+                        <div class="resume-entry-row">
+                            <span class="resume-org">Dr. A.P.J. Abdul Kalam Technical University (AKTU)</span>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="resume-section">
+                    <h2>Publications</h2>
+                    <ul class="resume-pubs">
+                        <li><strong>Divakar Singh</strong>, Priyanka Singh, Riyanka Jena, Rajat Subhra Chakraborty,
+                            “An Image Forensic Technique Based on JPEG Ghosts,” <em>Multimedia Tools and
+                                Applications</em>, Springer, 2022.</li>
+                        <li>Pardeep, <strong>Divakar Singh</strong>, Meenakshi Chaudhary, Sanjay Motia, “A Taxonomy of
+                            Data Inconsistencies and Their Operational Impact in Automatic Train Operation,” <em>IEEE
+                                STPEC 2025</em>, NIT Goa, India.</li>
+                        <li>Raj Singh, Moirangthem Suchitra Devi, <strong>Divakar Singh</strong>, Sandeep Kumar, “A
+                            Zero-Trust Identity-Based Authentication Framework for Secure OPC UA Communication in
+                            Industrial IoT,” <em>iSES 2026</em>, NIT Goa, India, 2026.</li>
+                        <li>Raj Singh, Moirangthem Suchitra Devi, <strong>Divakar Singh</strong>, Nungshisenla,
+                            “Context-Aware Hybrid Anomaly Scoring for Maritime Surveillance Using Spatial-Temporal
+                            Learning,” <em>iSES 2026</em>, India, 2026.</li>
+                    </ul>
+                </section>
+
+                <section class="resume-section">
+                    <p><strong>Languages:</strong> English (professional), Hindi (native).</p>
+                </section>
+            </article>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p class="footer-text">
+                <span class="footer-code">&lt;/code&gt;</span> © 2026 Divakar Singh | Crafted with passion.
+                <span class="footer-code">process.exit(0);</span>
+            </p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+
+</html>

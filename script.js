@@ -272,6 +272,7 @@ function setActiveNavLink() {
     'skills.html': 'skills.html',
     'projects.html': 'projects.html',
     'experience.html': 'experience.html',
+    'resume.html': 'resume.html',
     'contact.html': 'contact.html'
   };
 
@@ -494,6 +495,12 @@ document.addEventListener('DOMContentLoaded', () => {
   initMobileMenu();
   initNavigation();
   setActiveNavLink();
+
+  // Resume page: save as PDF via the browser print dialog
+  const resumePrint = document.getElementById('resumePrint');
+  if (resumePrint) {
+    resumePrint.addEventListener('click', () => window.print());
+  }
 });
 
 // Update active nav on scroll (for index.html Home/About switching)
