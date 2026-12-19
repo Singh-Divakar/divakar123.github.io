@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description"
-        content="Divakar Singh — Projects & Research: Production-deployed systems, published papers in forensics (Springer) and safety-critical data (IEEE)">
+        content="Divakar Singh — Projects & Research: metro rail signalling (DMRC CBTC, ATS, OPC UA) and defence systems (radar fusion, sensor integration), plus IEEE and Springer research">
     <title>Projects & Research — Divakar Singh | Systems Engineer</title>
 
     <!-- Google Fonts -->
@@ -73,19 +73,146 @@
                         <div class="project-number">#01</div>
                     </div>
                     <div class="project-content">
-                        <h3 class="project-title">OPC UA/DA Client for High-Speed Transport Control</h3>
+                        <h3 class="project-title">iCBTC Protocol Converter — DMRC</h3>
                         <p class="project-description">
-                            Built a high-performance OPC UA/DA client in C# for real-time communication in
-                            automatic train control and signaling systems. Implemented secure session management,
-                            multi-threaded data acquisition, automatic failover, and telemetry logging — ensuring
-                            low-latency, fault-tolerant data exchange across mission-critical subsystems.
+                            Engineered a Qt/C++ protocol converter that maps
+                            legacy signalling formats to standard interfaces for the DMRC
+                            Communications-Based Train Control (iCBTC) system.
+                        </p>
+                        <div class="project-tech">
+                            <code class="tech-tag">C++</code>
+                            <code class="tech-tag">Qt</code>
+                            <code class="tech-tag">CBTC</code>
+                            <code class="tech-tag">Railway Signalling</code>
+                            <code class="tech-tag">Protocol Conversion</code>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card glass-card">
+                    <div class="project-image">
+                        <span class="project-icon">🔗</span>
+                        <div class="project-number">#02</div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">OPC UA Signalling Integration — DMRC Line-10</h3>
+                        <p class="project-description">
+                            Integrated interlocking (CBI), line, carborne and zone
+                            controller systems over OPC UA in C#, giving each signalling
+                            subsystem a single standard interface for real-time data
+                            exchange.
                         </p>
                         <div class="project-tech">
                             <code class="tech-tag">C#</code>
                             <code class="tech-tag">OPC UA</code>
-                            <code class="tech-tag">OPC DA</code>
-                            <code class="tech-tag">Visual Studio</code>
+                            <code class="tech-tag">.NET</code>
+                            <code class="tech-tag">Interlocking</code>
                             <code class="tech-tag">Real-Time Systems</code>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card glass-card">
+                    <div class="project-image">
+                        <span class="project-icon">🚇</span>
+                        <div class="project-number">#03</div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Automatic Train Supervision (iATS) — DMRC Line-1</h3>
+                        <p class="project-description">
+                            Developed Automatic Train Supervision software in C# that
+                            communicates with field systems over OPC DA and UDP for live
+                            train supervision on DMRC Line-1.
+                        </p>
+                        <div class="project-tech">
+                            <code class="tech-tag">C#</code>
+                            <code class="tech-tag">OPC DA</code>
+                            <code class="tech-tag">UDP</code>
+                            <code class="tech-tag">ATS</code>
+                            <code class="tech-tag">Railway Signalling</code>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card glass-card">
+                    <div class="project-image">
+                        <span class="project-icon">🛡️</span>
+                        <div class="project-number">#04</div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Air Defence Control &amp; Reporting System</h3>
+                        <p class="project-description">
+                            Developed an Air Defence Control &amp; Reporting System in Qt/C++
+                            for the Indian Army that fuses ASTERIX CAT-48 radar data with
+                            GPS data into a single operational picture.
+                        </p>
+                        <div class="project-tech">
+                            <code class="tech-tag">C++</code>
+                            <code class="tech-tag">Qt</code>
+                            <code class="tech-tag">ASTERIX CAT-48</code>
+                            <code class="tech-tag">Radar Data Fusion</code>
+                            <code class="tech-tag">GPS</code>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card glass-card">
+                    <div class="project-image">
+                        <span class="project-icon">🏛️</span>
+                        <div class="project-number">#05</div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">RSDTS — National Rail Museum, Delhi</h3>
+                        <p class="project-description">
+                            Delivered RSDTS, a Qt/C++ hardware–software communication system
+                            over TCP/UDP, deployed at the National Rail Museum, Delhi.
+                        </p>
+                        <div class="project-tech">
+                            <code class="tech-tag">C++</code>
+                            <code class="tech-tag">Qt</code>
+                            <code class="tech-tag">TCP/IP</code>
+                            <code class="tech-tag">UDP</code>
+                            <code class="tech-tag">Hardware Integration</code>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card glass-card">
+                    <div class="project-image">
+                        <span class="project-icon">📡</span>
+                        <div class="project-number">#06</div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">IOMTS — Sensor Integration (Indian Army)</h3>
+                        <p class="project-description">
+                            Built IOMTS in Python, integrating microwave, underground and
+                            PIR sensors over WebSocket and serial links for the Indian Army.
+                        </p>
+                        <div class="project-tech">
+                            <code class="tech-tag">Python</code>
+                            <code class="tech-tag">WebSocket</code>
+                            <code class="tech-tag">Serial</code>
+                            <code class="tech-tag">IoT Sensors</code>
+                            <code class="tech-tag">PIR</code>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card glass-card">
+                    <div class="project-image">
+                        <span class="project-icon">🚙</span>
+                        <div class="project-number">#07</div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Fleet Management over OBD-II (Indian Army)</h3>
+                        <p class="project-description">
+                            Created a Python fleet management system that monitors vehicles
+                            in real time by reading their OBD-II data.
+                        </p>
+                        <div class="project-tech">
+                            <code class="tech-tag">Python</code>
+                            <code class="tech-tag">OBD-II</code>
+                            <code class="tech-tag">Real-Time Monitoring</code>
                             <code class="tech-tag">Telemetry</code>
                         </div>
                     </div>
@@ -93,19 +220,19 @@
 
                 <div class="project-card glass-card">
                     <div class="project-image">
-                        <span class="project-icon">🖥️</span>
-                        <div class="project-number">#02</div>
+                        <span class="project-icon">🐕</span>
+                        <div class="project-number">#08</div>
                     </div>
                     <div class="project-content">
-                        <h3 class="project-title">Remote Command & Monitoring Platform</h3>
+                        <h3 class="project-title">Watchdog Service for DMRC Systems</h3>
                         <p class="project-description">
-                            Built a REST-based platform for remote server command execution with real-time health
-                            dashboarding, automated fault diagnosis, and structured logging for post-incident analysis.
-                            Deployed across production server fleet.
+                            Built a Python watchdog service that restarts crashed processes
+                            automatically, raises alerts on crash counts and logs data for
+                            DMRC systems.
                         </p>
                         <div class="project-tech">
-                            <code class="tech-tag">C++</code>
-                            <code class="tech-tag">REST API</code>
+                            <code class="tech-tag">Python</code>
+                            <code class="tech-tag">Fault Tolerance</code>
                             <code class="tech-tag">Health Monitoring</code>
                             <code class="tech-tag">Logging</code>
                         </div>
@@ -114,15 +241,36 @@
 
                 <div class="project-card glass-card">
                     <div class="project-image">
+                        <span class="project-icon">📊</span>
+                        <div class="project-number">#09</div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Server Health Monitoring Dashboard</h3>
+                        <p class="project-description">
+                            Built a Python/Flask server-monitoring tool that collects CPU
+                            and disk usage from an Excel server inventory, with a Jinja web
+                            dashboard for live health metrics (Autolytics internship).
+                        </p>
+                        <div class="project-tech">
+                            <code class="tech-tag">Python</code>
+                            <code class="tech-tag">Flask</code>
+                            <code class="tech-tag">Jinja2</code>
+                            <code class="tech-tag">Server Monitoring</code>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card glass-card">
+                    <div class="project-image">
                         <span class="project-icon">🔬</span>
-                        <div class="project-number">#03</div>
+                        <div class="project-number">#10</div>
                     </div>
                     <div class="project-content">
                         <h3 class="project-title">JPEG Ghost Forensic Detection</h3>
                         <p class="project-description">
-                            Developed a JPEG-ghost-based algorithm for detecting spliced regions in tampered images.
-                            Evaluated against standard forensic datasets with improved detection accuracy.
-                            Published in Springer's Multimedia Tools & Applications (2022).
+                            Developed a JPEG-ghost-based algorithm for detecting spliced
+                            regions in tampered images. Published in Springer's Multimedia
+                            Tools and Applications (2022).
                         </p>
                         <div class="project-tech">
                             <code class="tech-tag">Python</code>
@@ -136,18 +284,18 @@
                 <div class="project-card glass-card">
                     <div class="project-image">
                         <span class="project-icon">🚆</span>
-                        <div class="project-number">#04</div>
+                        <div class="project-number">#11</div>
                     </div>
                     <div class="project-content">
-                        <h3 class="project-title">Data Consistency in Automatic Train Operations</h3>
+                        <h3 class="project-title">Data Inconsistencies in Automatic Train Operation</h3>
                         <p class="project-description">
-                            Proposed a taxonomy of data inconsistencies in ATO subsystems, mapping failure modes to
-                            operational safety impact. Presented methodology for detection and mitigation.
-                            Published at IEEE STPEC 2025.
+                            Proposed a taxonomy of data inconsistencies in ATO subsystems
+                            and mapped them to their operational impact. Published at IEEE
+                            STPEC 2025, NIT Goa.
                         </p>
                         <div class="project-tech">
-                            <code class="tech-tag">Data Systems</code>
                             <code class="tech-tag">Safety-Critical</code>
+                            <code class="tech-tag">Railway</code>
                             <code class="tech-tag">IEEE</code>
                             <code class="tech-tag">2025</code>
                         </div>
@@ -157,15 +305,14 @@
                 <div class="project-card glass-card">
                     <div class="project-image">
                         <span class="project-icon">🏠</span>
-                        <div class="project-number">#05</div>
+                        <div class="project-number">#12</div>
                     </div>
                     <div class="project-content">
                         <h3 class="project-title">Smart Home Automation Using Sensors</h3>
                         <p class="project-description">
-                            Built IoT-based smart home systems using sensors and microcontrollers to automate
-                            lighting, security, and appliance control. Integrated LDR, PIR motion, IR obstacle,
-                            and ultrasonic sensors with ESP32/ESP8266/Arduino UNO, controlled via Blynk Cloud
-                            for real-time remote monitoring and actuation.
+                            Built IoT smart home systems with LDR, PIR motion, IR obstacle
+                            and ultrasonic sensors on ESP32/ESP8266/Arduino UNO, controlled
+                            via Blynk Cloud for remote monitoring and actuation.
                         </p>
                         <div class="project-tech">
                             <code class="tech-tag">Arduino C++</code>
@@ -173,30 +320,6 @@
                             <code class="tech-tag">ESP32 / ESP8266</code>
                             <code class="tech-tag">Blynk Cloud</code>
                             <code class="tech-tag">IoT Sensors</code>
-                            <code class="tech-tag">Arduino UNO</code>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card glass-card">
-                    <div class="project-image">
-                        <span class="project-icon">📊</span>
-                        <div class="project-number">#06</div>
-                    </div>
-                    <div class="project-content">
-                        <h3 class="project-title">Centralized Server Health Monitoring Dashboard</h3>
-                        <p class="project-description">
-                            Developed a Python-based web dashboard for real-time monitoring of CPU, RAM, and disk
-                            usage across multiple servers. Features a single-window multi-server view with dynamic
-                            refresh, threshold-based status alerts, and responsive Jinja2-templated UI - built
-                            for proactive issue detection and operational visibility.
-                        </p>
-                        <div class="project-tech">
-                            <code class="tech-tag">Python</code>
-                            <code class="tech-tag">Jinja2</code>
-                            <code class="tech-tag">HTML / CSS / JS</code>
-                            <code class="tech-tag">REST API</code>
-                            <code class="tech-tag">Server Monitoring</code>
                         </div>
                     </div>
                 </div>

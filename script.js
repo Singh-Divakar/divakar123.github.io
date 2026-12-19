@@ -132,11 +132,11 @@ function initTypingEffect() {
   if (!typingElement) return;
 
   const phrases = [
-    'Software Developer',
-    'Systems & Backend Architect',
-    'Building Scalable Solutions',
-    'Low-Latency C++ / C# Engineer',
-    'Distributed Systems Builder'
+    'Backend & Real-Time Systems Engineer',
+    'C++ / Qt / C# Developer',
+    'Metro Rail Signalling (CBTC, ATS)',
+    'OPC UA / OPC DA Integration',
+    'Defence Systems Engineer'
   ];
 
   let phraseIndex = 0;

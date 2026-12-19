@@ -1050,6 +1050,10 @@ h3 {
   font-size: var(--font-size-sm);
 }
 
+.timeline-description + .timeline-description {
+  margin-top: var(--space-3);
+}
+
 /* ===========================
    Publications
    =========================== */
@@ -1227,6 +1231,14 @@ h3 {
   margin-top: var(--space-2);
 }
 
+.resume-subhead {
+  font-family: var(--font-mono);
+  font-size: var(--font-size-xs);
+  font-weight: 600;
+  color: var(--color-accent-primary);
+  margin-top: var(--space-3);
+}
+
 .resume-entry li,
 .resume-pubs li {
   margin-bottom: var(--space-2);
@@ -1303,6 +1315,11 @@ h3 {
   .resume-contact {
     font-size: 9.5pt;
     line-height: 1.4;
+  }
+
+  .resume-subhead {
+    font-size: 9pt;
+    margin-top: 4pt;
   }
 }
 
